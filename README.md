@@ -1,2 +1,2 @@
 # ChromaHunt-Support
-Support fir ChromaHunt
+Support for ChromaHunt
