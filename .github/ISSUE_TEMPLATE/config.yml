@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Feedback & Bug Report Form (No GitHub Account Needed)
+    url: https://forms.gle/TgvhJ12WbD4nz9j5A
+    about: Submit a bug report or feature suggestion via Google Forms without a GitHub account.
   - name: Support & Privacy Contact (Random Gaming)
     url: https://github.com/Random314/ChromaHunt-Support/blob/main/PRIVACY_POLICY.md#7-contact
     about: Find our support email for private inquiries or Play Store tester questions.
