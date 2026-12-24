@@ -1,0 +1,58 @@
+name: Feature Request
+description: Suggest a new feature, game mode, theme, or improvement for ChromaHunt
+title: "[Feature]: "
+labels: ["type:feature", "status:triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to make **ChromaHunt** even better? Share the details below!
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Motivation
+      description: What problem, pain point, or gameplay opportunity does this address?
+      placeholder: "e.g., I'd like a way to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe how you envision this feature working.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected Area
+      description: Which part of the app does this suggestion relate to?
+      options:
+        - Home & Themes
+        - Gameplay & Camera
+        - Color Engine / Scoring
+        - Review & Sharing
+        - Challenge Creator
+        - History
+        - General / Other
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered (Optional)
+      description: Any alternative solutions or workarounds you've thought of.
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context or Mockups (Optional)
+      description: Add any screenshots, sketches, examples, or extra context here.
+    validations:
+      required: false
